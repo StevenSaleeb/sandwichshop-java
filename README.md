@@ -1,17 +1,13 @@
-# TaskMaster – Simple Java To-Do App
+SandwichShop
+This is a simple Java console program that takes sandwich and drink orders and tells you the total cost and pickup time.
+It was written as a class project to practice Java basics like input validation, arithmetic, and working with dates and times.
 
-TaskMaster is a simple console-based to-do list manager written in Java. It allows users to add, complete, delete, and list tasks, with the ability to save tasks to a file.
-
-## Features
-- Add a task with a name and due date
-- View all current tasks
-- Mark tasks as complete
-- Delete tasks from the list
-- Simple and clean user interface via the console
-
-## Technologies
-- Java
-- Object-Oriented Programming (Classes & Objects)
-- Arrays and ArrayLists
-- Scanner (for user input)
-- Basic error handling
+What it Does
+    Lets the user enter:
+        The time of the order (between 11:00 AM and 6:59 PM)
+        The date (between October 15 and December 31, 2024)
+        Quantities for six menu items
+        (Chicken Supreme, Burger Bonanza, Veggie Delite, Water, Coffee, Chocolate Shake)
+        Calculates the total cost in dollars and cents.
+        Uses Zeller’s algorithm to figure out if the date is a weekday or weekend,
+        then adds either 20 (weekday) or 30 (weekend) minutes to estimate the pickup time.
